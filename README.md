@@ -17,7 +17,7 @@ I'm not a developer or a scripting expert. I just researched how to do this and 
 - System utilities: comes with a set of standard system utilities; web browser, file manager, terminal etc.
 - Runs in live mode: write the .iso file to a usb key or cdrom and boot most modern computers (doesn't require installation)
 - Hardware support: extra firmware packages so common wifi cards and other hardware function correctly
-- Installable: if you like photix, you can install it on your computer and add extra software packages to create your perfect desktop
+- Project base: if you like photix, you can add extra software packages to create your perfect desktop
 
 ### Details
 - Base: debian stable 64bit
